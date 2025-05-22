@@ -1,0 +1,1 @@
+First, verify that you have the minimum recommended tools.
