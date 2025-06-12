@@ -1,0 +1,68 @@
+NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your experience will be different if you're using Windows or Mac.
+
+-Install QGroundControl on your computer\
+-Download the Source Code for ArduPilot's Rover-4.2.3 release (https://github.com/ArduPilot/ardupilot/releases/tag/Rover-4.2.3)\
+-Compile it using these steps\
+
+---needs review and editing---
+```git submodule update --init --recursive
+  434  ./waf configure --board px4-v2
+  435  ./waf rover
+  436  build/px4-v2/bin/ardurover.apj
+  437  git clone --recursive https://github.com/ArduPilot/ardupilot.git
+  438  gpg --verify waf-2.1.5.tar.bz2.asc
+  439  ,/waf/urils/verify-sig.py waf-2.1.5
+  440  ./waf/urils/verify-sig.py waf-2.1.5
+  441  git clone https://github.com/ArduPilot/ardupilot.git
+  442  rm -rf ardupilot/
+  443  git clone https://github.com/ArduPilot/ardupilot.git
+  444  cd ardupilot
+  445  git submodule update --init --recursive
+  446  git checkout 2172cfb
+  447  git submodule update --init --recursive
+  448  ./waf configure --board Pixhawk 4
+  449  ./waf configure --board Pixhawk4
+  450  Tools/environment_install/install-prereqs-ubuntu.sh 
+  451  ./waf configure --board Pixhawk4
+  452  exit
+  453  cd ardupilot/
+  454  ./waf configure --board Pixhawk4
+  455  sudo apt install python
+  456  sudo apt install python-is-python3
+  457  ./waf configure --board Pixhawk4
+  458  exit
+  459  cd ardupilot/
+  460  ./waf configure --board Pixhawk4
+  461  sudo apt install gcc-arm-none-eabi
+  462  ./waf configure --board Pixhawk4
+  463  ./waf rover
+  464  python -m pip install empy
+  465  pip uninstall em
+  466  pip install empy
+  467  sudo apt install python3-pip
+  468  ./waf rover
+  469  python -m pip install empy
+  470  ./waf rover
+  471  python -m pip install pexpect
+  472  ./waf rover
+  473  python -m pip install -U future
+  474  ./waf rover
+  475  ./waf --targets bin/ardurover --upload
+  476  python -m pip install -U serial
+  477  ./waf --targets bin/ardurover --upload
+  478  python -m pip install -U Serial
+  479  ./waf --targets bin/ardurover --upload
+  480  pip3 uninstall serialization
+  481  pip3 uninstall serial
+  482  pip3 install pyserial
+  483  ./waf --targets bin/ardurover --upload
+  484  ./waf configure --board fmuv3 
+  485  ./waf rover
+  486  ./waf --targets bin/ardurover --upload
+```
+---end of review---
+
+-Open QGroundControl while connected to the internet\
+-Click on the QGroundControl logo icon in the top left of the window and select "Vehicle Setup"\
+-Navigate to the "Firmware" section and follow the steps it provides\ 
+-When it presents the option to choose your version, choose a custom firmware version and upload the file you created
