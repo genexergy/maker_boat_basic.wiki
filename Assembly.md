@@ -68,5 +68,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -Open QGroundControl while connected to the internet\
 -Click on the QGroundControl logo icon in the top left of the window and select "Vehicle Setup"\
 -Navigate to the "Firmware" section and follow the steps it provides\ 
--When it presents the option to choose your version, choose a custom firmware version and upload the file you created
-https://github.com/genexergy/maker_boat_basic/blob/main/20250530_mbb_working_firm_423.params
+-When it presents the option to choose your version, choose a custom firmware version and upload the file you created\
+-Download the parameters file from here: https://github.com/genexergy/maker_boat_basic/blob/main/20250530_mbb_working_firm_423.params\
+-Navigate to the "Parameters" section of the vehicle setup options and choose the file you've just downloaded
+-Navigate to the
