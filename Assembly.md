@@ -4,8 +4,8 @@ First, verify that you have the minimum recommended tools.
 NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your experience will be different if you're using Windows or Mac.
  
 -Install QGroundControl on your computer\
--Download the Source Code for ArduPilot's Rover-4.2.3 release (https://github.com/ArduPilot/ardupilot/releases/tag/Rover-4.2.3)\
--Compile it using these steps\
+-Download the Source Code for ArduPilot's Rover-4.2.3 release (https://github.com/ArduPilot/ardupilot/releases/tag/Rover-4.2.3) \
+-Compile it using these steps
 
 ---needs review and editing---
 ```git submodule update --init --recursive
@@ -69,8 +69,8 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -Click on the QGroundControl logo icon in the top left of the window and select "Vehicle Setup"\
 -Navigate to the "Firmware" section and follow the steps it provides\ 
 -When it presents the option to choose your version, choose a custom firmware version and upload the file you created\
--Download the parameters file from here: https://github.com/genexergy/maker_boat_basic/blob/main/20250530_mbb_working_firm_423.params\
--Navigate to the "Parameters" section of the vehicle setup options and choose the file you've just downloaded\
+-Download the parameters file from here: https://github.com/genexergy/maker_boat_basic/blob/main/20250530_mbb_working_firm_423.params \
+-Navigate to the "Parameters" section of the vehicle setup options and choose the file you've just downloaded \
 -Navigate to the safety section and disable all arming checks besides GPS lock
 
 ## **PixHawk Wiring**
@@ -88,9 +88,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 ## **Power Distribution**
 
 ## **3D Printed Parts**
--https://github.com/genexergy/maker_boat_basic/blob/main/2x%20SUP_fin_mount.3mf
-
-
+-https://github.com/genexergy/maker_boat_basic/blob/main/2x%20SUP_fin_mount.3mf \
 -https://github.com/genexergy/maker_boat_basic/blob/main/2x%20fin_mount_top.3mf
 
 
