@@ -1,5 +1,5 @@
-NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your experience will be different if you're using Windows or Mac.
-
+## **NOTE:** This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your experience will be different if you're using Windows or Mac.
+ 
 -Install QGroundControl on your computer\
 -Download the Source Code for ArduPilot's Rover-4.2.3 release (https://github.com/ArduPilot/ardupilot/releases/tag/Rover-4.2.3)\
 -Compile it using these steps\
