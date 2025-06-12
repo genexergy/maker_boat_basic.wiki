@@ -84,6 +84,35 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -The GPS and external compass module have two JST connectors. Plug the larger one into the port labeled ‘GPS’ and plug the smaller connector into the ‘I2C’ port on the Pixhawk.
 
 ## **X9 Binding and Switch Setup**
+-Charge the batteries\
+-Then, we will bind the transmitter and the receiver. You can also watch this [video](https://www.youtube.com/watch?v=1HOSKQUbbZw) to see the binding procedure.\
+-Flip the transmitter over and open the battery compartment. You might need to use a small screwdriver to gently lift the tab on the cover\
+-Check the polarity labels. Some of these units shipped with mislabeled polarity indicators in the battery compartment. Ensure that the positive ‘+’ indicator is on the same side as the red battery wire\
+-Insert both batteries, close the battery compartment and flip the transmitter back over\
+-Press the power button or flip the switch located in between both sticks to turn it on. If the transmitter does not power on, check the TX battery voltage (make sure they’re fully charged) and double-check polarity. If they are fully charged and the polarity is correct, remove the batteries and check the positive ends. If they are flat (not domed), use a small screwdriver to gently bend the positive ends slightly upwards to ensure a physical connection between both batteries\
+-After the transmitter is powered on, you may see a switch, throttle, and/or failsafe warning. These can be ignored for now. If any warnings appear, hit any button to close them and then you should see the main screen with the current model (MODEL 01) indicated, as well as the battery voltage.
+
+-Press and hold the power button until the Taranis turns on\
+-Bind the Taranis with the X8R Reciever\
+
+    Press the ‘Menu’ button once
+    With ‘MODEL01’ selected, press the ‘Page’ button once
+    Use the scroll wheel to scroll down to ‘Mode’
+    Push down on the scroll wheel to change the mode, and scroll until you have selected ‘ACCST D16’. With ‘ACCST D16’ selected, push down once on the scroll wheel to select this option
+    Scroll down to ‘RxNum’ and push down on the scroll wheel once. Leave the RxNum set to 01 and scroll over to ‘Bnd’. Push down on the scroll wheel once
+    After you select ‘Bnd’ a window with different channel options will open. Select ‘Ch1-8 Telem OFF’
+    The transmitter should start chirping
+
+Putting the X9 Lite into Bind Mode
+
+    Use a small screwdriver to push down on the failsafe button on the X8R receiver while connecting a 4S LiPo to the Power module. This will put the receiver into bind mode
+
+Use a small screwdriver to push down the failsafe button the X8R while applying power.
+
+    Once the transmitter and receiver are bound the LED on the X8R will flash red and green
+    Press down on the scroll wheel once to take the transmitter out of bind mode (and to end the chirping)
+    Disconnect the battery
+    Reconnect the battery and the LED on the X8R should now flash solid green to indicate that it is bound to a transmitter
 
 ## **QGroundControl Radio Calibration and Switch Setup**
 
