@@ -71,7 +71,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -When it presents the option to choose your version, choose a custom firmware version and upload the file you created\
 -Download the parameters file from here: https://github.com/genexergy/maker_boat_basic/blob/main/20250530_mbb_working_firm_423.params\
 -Navigate to the "Parameters" section of the vehicle setup options and choose the file you've just downloaded\
--Navigate to the
+-Navigate to the safety section and disable all arming checks besides GPS lock
 
 ## **PixHawk Wiring**
 
@@ -86,6 +86,10 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 ## **Sonar Setup**
 
 ## **Power Distribution**
+
+## **3D Printed Parts**
+<!-- Cam needs to upload this, I do not have a location to source the  -->
+
 
 ## **Boogie Board Mounting**
 
