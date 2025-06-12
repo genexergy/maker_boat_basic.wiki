@@ -88,7 +88,8 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 ## **Power Distribution**
 
 ## **3D Printed Parts**
-<!-- Cam needs to upload this, I do not have a location to source the  -->
+-https://github.com/genexergy/maker_boat_basic/blob/main/2x%20SUP_fin_mount.3mf\
+-
 
 
 ## **Boogie Board Mounting**
