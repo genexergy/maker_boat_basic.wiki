@@ -74,6 +74,14 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -Navigate to the safety section and disable all arming checks besides GPS lock
 
 ## **PixHawk Wiring**
+-If this is your first build, BE GENTLE with cable connectors, as the JST connectors break easily if forced.\
+-Do not connect the Power module to the Pixhawk yet – wait until the power distribution step\
+-Find the telemetry radio cable and connect one end to the radio and the other to TELEM 2 on the Pixhawk\
+-Use a 3-wire servo cable to connect the Pixhawk to the SBUS connector on the Taranis. The SBUS port is the 3-pin male with horizontal orientation on the bottom right. The ordering of the wires is signal, power, ground, so orient the cable with the black (ground) to the right.\
+-The X8R receiver with a 3-wire servo cable plugged into the SBUS port.\
+-Connect the other end of the RC receiver cable to the back of the Pixhawk and the RC IN\
+-Plug a 3-wire servo cable into the RC IN pins on the Pixhawk. Take note of the order of the wires\
+-The GPS and external compass module have two JST connectors. Plug the larger one into the port labeled ‘GPS’ and plug the smaller connector into the ‘I2C’ port on the Pixhawk.
 
 ## **X9 Binding and Switch Setup**
 
