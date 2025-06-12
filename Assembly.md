@@ -89,7 +89,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 
 ## **3D Printed Parts**
 -https://github.com/genexergy/maker_boat_basic/blob/main/2x%20SUP_fin_mount.3mf\
--
+-https://github.com/genexergy/maker_boat_basic/blob/main/2x%20fin_mount_top.3mf
 
 
 ## **Boogie Board Mounting**
