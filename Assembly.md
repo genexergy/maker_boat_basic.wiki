@@ -163,6 +163,7 @@ If your receiver and transmitter are bound and you have set up the switches on y
 * Toggle Channel 5 between its different positions and you should hear audible announcements when the flight mode changes, or pre-arm check warnings
 
 ## Arm Switch
+****You can skip this step if you downloaded the parameters as outlined in the earlier section [PixHawk Firmware and Rover Parameters](.****
 * To use Channel 6 (switch SD) to arm/disarm the vehicle, click on ‘Parameters’ at the bottom of the screen In the Search box, type ‘RC6_’ and all the options for RC channel 6 will appear below
 * Click on ‘RC6_OPTION’, enter 41, and click ‘Save’
 * Toggle Channel 6 (switch SD) on the transmitter and you should hear two tones and a warning that pre-arm calibrations need to be performed. These warnings indicate that you tried to arm the vehicle, but the sensors are not calibrated
