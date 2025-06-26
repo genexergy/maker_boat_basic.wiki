@@ -16,11 +16,11 @@ POWER AND WIRING\
 1x 4S 5000 mAh 50C LiPo Battery with XT60 (https://www.amazon.com/HRB-Battery-Connector-Quadcopter-Airplane/dp/B07CYRTBQY?dchild=1&keywords=hrb+5000mah+14.8+v+lipo&qid=1591382260&sr=8-1) \
 1x Screw terminal strip (https://www.amazon.com/Marine-Terminal-Nickel-0113-10-3640-06-Dinkle/dp/B00TU6AYAG?dchild=1&keywords=6+screw+terminal+35a&qid=1591384157&sr=8-11) \
 12 AWG Wire\
-12 AWG Wire Spade Crimp Connectors\
+12 AWG Wire Spade Crimp Connectors
 
 3D PRINTED PARTS\
 2x M200 Mounts\
-2x Paddleboard Fin Mounts & Brackets\
+2x Paddleboard Fin Mounts & Brackets
 
 HARDWARE\
 2x Paddleboard Fins such as the Abahub 9/10'' SUP Single Center Fin (https://www.amazon.com/dp/B0C5GK45QN?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1) \
@@ -35,7 +35,7 @@ M3 Nuts\
 10-32 Washers\
 8-32 Nuts\
 8-32 Washers\
-Adhesive Velcro\
+Adhesive Velcro
 
 SONAR\
-Humminbird Helix 7\
+Humminbird Helix 7
