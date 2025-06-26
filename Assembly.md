@@ -104,7 +104,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 * After you select ‘Bnd’ a window with different channel options will open. Select ‘Ch1-8 Telem OFF’
 * The transmitter should start chirping
 
-## Putting the X9 Lite into Bind Mode
+## Putting the X9D into Bind Mode
 
 * Use a small screwdriver to push down on the failsafe button on the X8R receiver while connecting a 4S LiPo to the Power module. This will put the receiver into bind mode
 * Use a small screwdriver to push down the failsafe button the X8R while applying power.
@@ -112,6 +112,37 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 * Press down on the scroll wheel once to take the transmitter out of bind mode (and to end the chirping)
 * Disconnect the battery
 * Reconnect the battery and the LED on the X8R should now flash solid green to indicate that it is bound to a transmitter
+
+## FrSky X9D Switch Setup
+The X9 Lite has 5 switches and 1 knob dial in addition to the 2 gimbal sticks. The switch names and their positions are shown on the display after the transmitter is turned on. FrSky names the switches ‘S’ followed by a letter A-E and their locations on the transmitter are indicated in the first image in this post. The switches on the FrSky X9 Lite need to be set up so that they are active on the radio and read by QGC and can be used to change vehicle operation modes (manual, loiter, auto), arm/disarm the vehicle, start/stop a camera, move a gimbal, etc.
+
+* Power on your transmitter
+* In the main menu on the transmitter hit the ‘Menu’ button once to enter the first page for your model
+* Press the ‘Page’ button until you reach the 5th page ‘INPUTS’
+* Do not modify the first 4 entries, which should read Thr, Ail, Ele, Rud
+* Use the scroll wheel to scroll down to ‘I05’ and press the scroll wheel once
+* Scroll down to ‘Source’ and press the scroll wheel once. The highlighted text should start flashing
+* Flip switch ‘SA’ up and down. The text should now flash ‘SA’. Press the scroll wheel once to select it as the source for Channel 5
+* Scroll up to ‘Name’ and press the scroll wheel once. Use the scroll wheel to spell out ‘mode’
+* Press ‘Exit’ until you return to the ‘INPUTS’ page
+* Scroll down to ‘I06’ and press the scroll wheel once
+* Scroll down to ‘Source’ and press the scroll wheel once. The highlighted text should start flashing
+* Flip switch ‘SD’ up and down. The text should now flash ‘SD’. Press the scroll wheel once to select it as the source for Channel 6
+* Scroll up to ‘Name’ and press the scroll wheel once. Use the scroll wheel to spell out ‘arm’
+* Press ‘Exit’ until you return to the ‘INPUTS’ page
+* Press the ‘Page’ button once to reach the 6th page ‘MIXER’. Note that the following steps on the ‘MIXER’ page are very similar to those just executed on the ‘INPUTS’ page
+* Do not modify the first 4 entries, which should read Thr, Ail, Ele, Rud
+* Scroll down to CH5 and press the scroll wheel once
+* In the MIXER page for CH5, scroll down to ‘Source’ and press the scroll wheel once. The highlighted text should start flashing
+* Flip switch ‘SA’ up and down. The text should now flash ‘SA’. Press the scroll wheel once to select it as the source for Channel 5
+* Scroll up to ‘Name’ and press the scroll wheel once. Use the scroll wheel to spell out ‘mode’
+* Press ‘Exit’ when finished
+* Scroll down to ‘CH6’ and press the scroll wheel once
+* Scroll down to ‘Source’ and press the scroll wheel once. The highlighted text should start flashing
+* Flip switch ‘SD’ up and down. The text should now flash ‘SD’. Press the scroll wheel once to select it as the source for Channel 6
+* Scroll up to ‘Name’ and press the scroll wheel once. Use the scroll wheel to spell out ‘arm’ and press ‘Exit’ when finished
+* Press ‘Exit’ until you return to the main display screen
+Two switches, SA and SD, should be setup on the X9 Lite and can be configured in QGroundControl to change the navigation mode and to arm/disarm the vehicle. Now, proceed to [radio setup in QGC](https://squirm.tech/qgc-radio/).
 
 # **QGroundControl Radio Calibration and Switch Setup**
 
