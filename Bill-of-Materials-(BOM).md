@@ -16,7 +16,8 @@ POWER AND WIRING\
 1x 4S 5000 mAh 50C LiPo Battery with XT60 (https://www.amazon.com/HRB-Battery-Connector-Quadcopter-Airplane/dp/B07CYRTBQY?dchild=1&keywords=hrb+5000mah+14.8+v+lipo&qid=1591382260&sr=8-1) \
 1x Screw terminal strip (https://www.amazon.com/Marine-Terminal-Nickel-0113-10-3640-06-Dinkle/dp/B00TU6AYAG?dchild=1&keywords=6+screw+terminal+35a&qid=1591384157&sr=8-11) \
 12 AWG Wire\
-12 AWG Wire Spade Crimp Connectors
+12 AWG Wire Spade Crimp Connectors\
+2x Female MT60 connectors
 
 3D PRINTED PARTS\
 2x M200 Mounts\
