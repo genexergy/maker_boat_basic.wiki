@@ -189,6 +189,13 @@ The junction box construction steps outlined below will make sure that all your 
 
 When you're finished with junciton box construction, you can proceed to the setup of your M200 motors and ESCs.
 # **Motor and ESC Setup**
+## Caution
+The M200 motors are water-cooled so do not run them in air for more than a second or two. These are powerful motors so don’t stick your fingers anywhere near them when they’re connected to a power source.
+
+## Thruster Rotation
+Here we will set up the M200s so that they rotate in opposite directions. The right M200 should rotate clockwise and the left M00 should rotate counterclockwise.
+* Follow these [instructions](https://bluerobotics.com/learn/changing-a-propeller/) from Blue Robotics to change the propeller.
+*Mount each M200 to its mount by slotting it in and using an Allen wrench/hexdriver to secure it with 10mm M3 bolts placed in the deep holes from the front of the mount. 
 
 # **Sonar Setup**
 
