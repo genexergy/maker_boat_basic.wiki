@@ -10,7 +10,7 @@ AUTOPILOT\
 
 RC TRANSMITTER AND RECIEVER\
 1x FrSky Taranis X9 Lite RC Transmitter (https://www.frsky-rc.com/product/taranis-x9-lite/) \
-1x FrSkt X8R RC Reciever (https://www.frsky-rc.com/product/x8r/) \
+1x FrSkt X8R RC Reciever (https://www.frsky-rc.com/product/x8r/)
 
 POWER AND WIRING\
 1x 4S 5000 mAh 50C LiPo Battery with XT60 (https://www.amazon.com/HRB-Battery-Connector-Quadcopter-Airplane/dp/B07CYRTBQY?dchild=1&keywords=hrb+5000mah+14.8+v+lipo&qid=1591382260&sr=8-1) \
