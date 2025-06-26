@@ -1,6 +1,6 @@
 First, verify that you have the minimum recommended tools.
 
-## **PixHawk Firmware and Rover Parameters**
+# **PixHawk Firmware and Rover Parameters**
 NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your experience will be different if you're using Windows or Mac.
  
 -Install QGroundControl on your computer\
@@ -73,7 +73,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -Navigate to the "Parameters" section of the vehicle setup options and choose the file you've just downloaded \
 -Navigate to the safety section and disable all arming checks besides GPS lock
 
-## **PixHawk Wiring**
+# **PixHawk Wiring**
 -If this is your first build, BE GENTLE with cable connectors, as the JST connectors break easily if forced.\
 -Do not connect the Power module to the Pixhawk yet – wait until the power distribution step\
 -Find the telemetry radio cable and connect one end to the radio and the other to TELEM 2 on the Pixhawk\
@@ -83,7 +83,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 -Plug a 3-wire servo cable into the RC IN pins on the Pixhawk. Take note of the order of the wires\
 -The GPS and external compass module have two JST connectors. Plug the larger one into the port labeled ‘GPS’ and plug the smaller connector into the ‘I2C’ port on the Pixhawk.
 
-## **X9 Binding and Switch Setup**
+# **X9 Binding and Switch Setup**
 * Charge the batteries
 * Then, we will bind the transmitter and the receiver. You can also watch this [video](https://www.youtube.com/watch?v=1HOSKQUbbZw) to see the binding procedure.
 * Flip the transmitter over and open the battery compartment. You might need to use a small screwdriver to gently lift the tab on the cover
@@ -94,7 +94,7 @@ NOTE: This was done using Pop!_OS, a Linux distribution based on Ubuntu. Your ex
 
 * Press and hold the power button until the Taranis turns on
 
-Bind the Taranis with the X8R Reciever
+## Bind the Taranis with the X8R Reciever
 
 * Press the ‘Menu’ button once
 * With ‘MODEL01’ selected, press the ‘Page’ button once
@@ -104,34 +104,32 @@ Bind the Taranis with the X8R Reciever
 * After you select ‘Bnd’ a window with different channel options will open. Select ‘Ch1-8 Telem OFF’
 * The transmitter should start chirping
 
-Putting the X9 Lite into Bind Mode
+## Putting the X9 Lite into Bind Mode
 
-    Use a small screwdriver to push down on the failsafe button on the X8R receiver while connecting a 4S LiPo to the Power module. This will put the receiver into bind mode
+* Use a small screwdriver to push down on the failsafe button on the X8R receiver while connecting a 4S LiPo to the Power module. This will put the receiver into bind mode
+* Use a small screwdriver to push down the failsafe button the X8R while applying power.
+* Once the transmitter and receiver are bound the LED on the X8R will flash red and green
+* Press down on the scroll wheel once to take the transmitter out of bind mode (and to end the chirping)
+* Disconnect the battery
+* Reconnect the battery and the LED on the X8R should now flash solid green to indicate that it is bound to a transmitter
 
-Use a small screwdriver to push down the failsafe button the X8R while applying power.
+# **QGroundControl Radio Calibration and Switch Setup**
 
-    Once the transmitter and receiver are bound the LED on the X8R will flash red and green
-    Press down on the scroll wheel once to take the transmitter out of bind mode (and to end the chirping)
-    Disconnect the battery
-    Reconnect the battery and the LED on the X8R should now flash solid green to indicate that it is bound to a transmitter
+# **Junction Box Construction**
 
-## **QGroundControl Radio Calibration and Switch Setup**
+# **Thruster and ESC Setup**
 
-## **Junction Box Construction**
+# **Sonar Setup**
 
-## **Thruster and ESC Setup**
+# **Power Distribution**
 
-## **Sonar Setup**
-
-## **Power Distribution**
-
-## **3D Printed Parts**
+# **3D Printed Parts**
 -https://github.com/genexergy/maker_boat_basic/blob/main/2x%20SUP_fin_mount.3mf \
 -https://github.com/genexergy/maker_boat_basic/blob/main/2x%20fin_mount_top.3mf
 
 
-## **Boogie Board Mounting**
+# **Boogie Board Mounting**
 
-## **Sensor Calibration**
+# **Sensor Calibration**
 
-## **Maiden Voyage**
+# **Maiden Voyage**
