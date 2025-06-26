@@ -142,9 +142,32 @@ The X9 Lite has 5 switches and 1 knob dial in addition to the 2 gimbal sticks. T
 * Flip switch ‘SD’ up and down. The text should now flash ‘SD’. Press the scroll wheel once to select it as the source for Channel 6
 * Scroll up to ‘Name’ and press the scroll wheel once. Use the scroll wheel to spell out ‘arm’ and press ‘Exit’ when finished
 * Press ‘Exit’ until you return to the main display screen
-Two switches, SA and SD, should be setup on the X9 Lite and can be configured in QGroundControl to change the navigation mode and to arm/disarm the vehicle. Now, proceed to [radio setup in QGC](https://squirm.tech/qgc-radio/).
+Two switches, SA and SD, should be setup on the X9 Lite and can be configured in QGroundControl to change the navigation mode and to arm/disarm the vehicle. Now, proceed to radio setup in QGC.
 
 # **QGroundControl Radio Calibration and Switch Setup**
+This post covers QGroundControl [radio setup](https://docs.qgroundcontrol.com/en/SetupView/Radio.html) and calibration. In QGroundControl the RC transmitter is referred to as a radio. After calibrating your radio, you will set your ‘flight’ modes, and setup an arm/disarm switch on your transmitter.
+
+If your receiver and transmitter are bound and you have set up the switches on your transmitter then proceed with the steps below.
+
+## Flight Mode
+* Power on your transmitter and the Pixhawk, plug a telemetry radio into a USB port on your computer, and open QGC
+* Click on the Gears icon
+* Click on ‘Radio’
+* Move switches SA and SD and watch the Channel Monitor. You should see the sliders move for channels 5 and 6
+* Calibrate the radio by clicking the ‘Calibrate’ button and follow the instructions on the screen
+* Click on ‘Flight Modes’ and in the ‘Flight mode channel’ drop down menu select ‘Channel 5’
+* Set ‘Flight Mode 1’ to Manual. This corresponds to the upward position of Channel 5 (switch SA)
+* Leave Flight Modes 2 and 3 alone
+* Set ‘Flight Mode 4’ to ‘Loiter.’ This corresponds to the midpoint position of Channel 5 (switch SA)
+* Set ‘Flight Mode 6’ to ‘Auto.’ This corresponds to the downward position of Channel 5 (switch SA)
+* Toggle Channel 5 between its different positions and you should hear audible announcements when the flight mode changes, or pre-arm check warnings
+
+## Arm Switch
+* To use Channel 6 (switch SD) to arm/disarm the vehicle, click on ‘Parameters’ at the bottom of the screen In the Search box, type ‘RC6_’ and all the options for RC channel 6 will appear below
+* Click on ‘RC6_OPTION’, enter 41, and click ‘Save’
+* Toggle Channel 6 (switch SD) on the transmitter and you should hear two tones and a warning that pre-arm calibrations need to be performed. These warnings indicate that you tried to arm the vehicle, but the sensors are not calibrated
+
+After you have finished with QGroundControl [radio setup](https://docs.qgroundcontrol.com/en/SetupView/Radio.html) and calibration, proceed to Junction Box Construction.
 
 # **Junction Box Construction**
 
