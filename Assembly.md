@@ -187,10 +187,12 @@ The junction box construction steps outlined below will make sure that all your 
 * Secure the FrSky X8R and the SiK telemetry radio using double sided tape or zip ties
 * Tape the FrSky X8R receiver wires to the side of the junction box
 
-When you're finished with junciton box construction, you can proceed to the setup of your M200 motors and ESCs.
+When you're finished with junction box construction, you can proceed to the setup of your M200 motors and ESCs.
 # **Motor and ESC Setup**
 ## Caution
 The M200 motors are water-cooled so do not run them in air for more than a second or two. These are powerful motors so don’t stick your fingers anywhere near them when they’re connected to a power source.
+
+Carefully solder the female MT60 connectors to the ends of the motor cables so they are capable of connecting with the ESCs.
 
 ## Thruster Rotation
 Here we will set up the M200s so that they rotate in opposite directions. The right M200 should rotate clockwise and the left M00 should rotate counterclockwise.
