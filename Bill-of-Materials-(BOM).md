@@ -25,7 +25,7 @@ POWER AND WIRING\
 HARDWARE\
 2x Paddleboard Fins such as the Abahub 9/10'' SUP Single Center Fin (https://www.amazon.com/dp/B0C5GK45QN?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1) \
 1x IP65 Junction Box (https://www.amazon.com/Zulkit-Waterproof-Electrical-Transparent-290x190x140mm/dp/B081M1MVJ6?crid=3TA54885N0AI4&dchild=1&keywords=ip65%2Bjunction%2Bbox&qid=1591385466&sprefix=ip65%2B%2Caps%2C235&sr=8-10&th=1) \
-1/4" thick hobby plywood with dimensions greater than the Junction Box, 300mm x 200mm x 160mm \ 
+1/4" thick hobby plywood with dimensions greater than the Junction Box, 300mm x 200mm x 160mm\
 M6 Nuts\
 M3 Bolts At lengths of 25mm,15mm,10mm\
 M3 Nuts\
